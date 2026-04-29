@@ -1,0 +1,7 @@
+streamlit
+langchain
+langgraph
+faiss-cpu
+chromadb
+transformers
+sentence-transformers
